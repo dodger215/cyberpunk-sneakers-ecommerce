@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entity - NEXUS</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <nav class="nav glass glass-glow">
+    <a href="/" class="nav-logo">NEXUS_</a>
+    <div style="display:flex; gap:1.5rem; color:var(--text-main)">
+      <a href="/cart.html" style="color:var(--neon-cyan); position:relative; text-decoration:none">
+        <i data-lucide="shopping-cart"></i>
+        <span class="cart-badge" style="position:absolute; top:-8px; right:-8px; background:var(--neon-pink); color:white; font-size:10px; font-weight:bold; border-radius:50%; width:16px; height:16px; display:flex; align-items:center; justify-content:center;">0</span>
+      </a>
+    </div>
+  </nav>
+
+  <div style="padding-top:8rem; max-width:1200px; margin:0 auto; padding-bottom:4rem;" id="productContainer">
+    <div class="loader"></div>
+  </div>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script type="module" src="/product.js"></script>
+</body>
+</html>

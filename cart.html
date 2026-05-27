@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inventory - NEXUS</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <nav class="nav glass glass-glow">
+    <a href="/" class="nav-logo">NEXUS_</a>
+    <div style="display:flex; gap:1.5rem; color:var(--text-main)">
+      <a href="/cart.html" style="color:var(--neon-cyan); position:relative; text-decoration:none">
+        <i data-lucide="shopping-cart"></i>
+        <span class="cart-badge" style="position:absolute; top:-8px; right:-8px; background:var(--neon-pink); color:white; font-size:10px; font-weight:bold; border-radius:50%; width:16px; height:16px; display:flex; align-items:center; justify-content:center;">0</span>
+      </a>
+    </div>
+  </nav>
+
+  <div style="padding-top:8rem; max-width:1200px; margin:0 auto; padding-bottom:4rem;">
+    <h1 class="glitch-title" style="font-size:3rem; margin-bottom:3rem;">Acquired <span class="text-neon">Assets</span></h1>
+    
+    <div style="display:grid; grid-template-columns: 2fr 1fr; gap:3rem;" id="cartLayout">
+      <div id="cartItems">
+        <!-- items -->
+      </div>
+      <div class="glass glass-glow" style="padding:2rem; border-radius:12px; height:fit-content;">
+        <h2 style="font-size:1.25rem; font-weight:700; letter-spacing:2px; margin-bottom:2rem; text-transform:uppercase;">Transaction Data</h2>
+        <div style="display:flex; justify-content:space-between; margin-bottom:1rem; color:#aaa; font-size:0.875rem;">
+          <span>RAW_VALUE</span> <span id="subTotal">$0.00</span>
+        </div>
+        <div style="height:1px; background:rgba(255,255,255,0.1); margin-bottom:1rem;"></div>
+        <div style="display:flex; justify-content:space-between; margin-bottom:2.5rem; font-weight:700; font-size:1.5rem;">
+          <span>TOTAL</span> <span id="totalAmt" class="text-neon">$0.00</span>
+        </div>
+        <button class="btn-cyber" style="width:100%;">Execute Order</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script type="module" src="/cart.js"></script>
+</body>
+</html>

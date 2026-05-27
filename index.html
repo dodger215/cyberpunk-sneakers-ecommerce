@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXUS - Cyber Sneakers</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <nav class="nav glass glass-glow">
+    <a href="#" class="nav-logo">NEXUS_</a>
+    <div style="display:flex; gap:1.5rem; color:var(--text-main)">
+      <i data-lucide="search" style="cursor:pointer"></i>
+      <i data-lucide="shopping-cart" style="cursor:pointer; color:var(--neon-cyan)"></i>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-grid">
+      <div data-aos="fade-right">
+        <p class="text-neon" style="letter-spacing: 4px; font-weight:600; margin-bottom: 1rem;">SYSTEM ONLINE // V 2.0</p>
+        <h1 class="glitch-title">Step Into<br>The <span class="text-neon">Future.</span></h1>
+        <p style="font-size: 1.125rem; color: #a0a0a0; margin-bottom: 2.5rem; max-width: 400px; line-height: 1.8;">
+          Augmented footwear designed for the urban grid. Lightweight, reactive, and illuminated.
+        </p>
+        <button class="btn-cyber">Initialize Cart</button>
+      </div>
+      <div data-aos="fade-left" style="display:flex; justify-content:center;">
+        <img src="https://cdn.dummyjson.com/products/images/mens-shoes/Nike%20Air%20Jordan%201%20Red%20And%20Black/thumbnail.png" alt="Cyber Sneaker" class="hero-sneaker">
+      </div>
+    </div>
+  </section>
+
+  <section style="border-top: 1px solid rgba(255,255,255,0.05); background: linear-gradient(to bottom, rgba(0,255,204,0.02), transparent);">
+    <div style="text-align:center; padding-top: 5rem;">
+      <h2 style="font-size: 2.5rem; text-transform:uppercase; letter-spacing:2px;">Target <span class="text-neon">Acquired</span></h2>
+    </div>
+    <div class="product-grid" id="productGrid">
+      <div style="grid-column: 1/-1"><div class="loader"></div></div>
+    </div>
+  </section>
+
+  <footer class="glass" style="padding: 4rem 2rem; text-align:center; margin-top: 4rem;">
+    <h2 class="nav-logo" style="margin-bottom: 1rem;">NEXUS_</h2>
+    <p style="color:#666; font-size:0.875rem; letter-spacing:1px;">END OF TRANSMISSION.</p>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
